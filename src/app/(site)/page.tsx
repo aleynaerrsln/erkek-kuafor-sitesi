@@ -20,10 +20,9 @@ export default function HomePage() {
   return (
     <>
       {/* ---------- HERO ---------- */}
-      <section className="relative isolate flex min-h-svh items-end overflow-hidden pb-16 sm:items-center sm:pb-0">
+      <section className="theme-dark relative isolate flex min-h-svh items-end overflow-hidden pb-16 sm:items-center sm:pb-0">
         <Image src={HERO_IMAGE} alt="" fill priority sizes="100vw" className="-z-20 object-cover" />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-ink via-ink/80 to-ink/30" />
-        <div className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-gradient-to-t from-ink to-transparent" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-ink/95 via-ink/70 to-ink/20" />
 
         <div className="container-x pt-32">
           <div className="max-w-2xl animate-fade-up">
@@ -56,12 +55,12 @@ export default function HomePage() {
       </section>
 
       {/* ---------- RAKAMLAR ---------- */}
-      <section className="border-y border-line bg-coal">
-        <div className="container-x grid grid-cols-2 divide-line lg:grid-cols-4 lg:divide-x">
+      <section className="bg-gold text-white">
+        <div className="container-x grid grid-cols-2 divide-white/25 lg:grid-cols-4 lg:divide-x">
           {STATS.map((stat) => (
             <div key={stat.label} className="px-4 py-10 text-center">
-              <p className="font-display text-4xl font-semibold text-gold sm:text-5xl">{stat.value}</p>
-              <p className="mt-2 text-xs font-semibold tracking-[0.2em] text-muted uppercase">{stat.label}</p>
+              <p className="font-display text-4xl font-semibold sm:text-5xl">{stat.value}</p>
+              <p className="mt-2 text-xs font-semibold tracking-[0.2em] text-white/80 uppercase">{stat.label}</p>
             </div>
           ))}
         </div>
@@ -159,7 +158,7 @@ export default function HomePage() {
       </section>
 
       {/* ---------- INSTAGRAM ---------- */}
-      <section className="border-y border-line bg-coal py-24 sm:py-32">
+      <section className="theme-dark pattern-dark py-24 sm:py-32">
         <div className="container-x">
           <div className="flex flex-wrap items-end justify-between gap-8">
             <SectionHeading
@@ -183,7 +182,7 @@ export default function HomePage() {
           <SectionHeading eyebrow="Müşteri Yorumları" title="Bizi tercih edenler ne diyor?" align="center" />
           <div className="mt-16 grid gap-6 lg:grid-cols-3">
             {TESTIMONIALS.map((t) => (
-              <figure key={t.name} className="card relative p-8">
+              <figure key={t.name} className="card relative p-8 transition hover:-translate-y-1 hover:shadow-lg">
                 <span className="absolute top-4 right-6 font-display text-7xl leading-none text-gold/20">&ldquo;</span>
                 <div className="flex gap-1 text-gold">
                   {Array.from({ length: 5 }).map((_, i) => (
@@ -199,9 +198,9 @@ export default function HomePage() {
       </section>
 
       {/* ---------- ÇAĞRI ---------- */}
-      <section className="relative isolate overflow-hidden py-28">
+      <section className="theme-dark relative isolate overflow-hidden py-28">
         <Image src={CTA_IMAGE} alt="" fill sizes="100vw" className="-z-20 object-cover" />
-        <div className="absolute inset-0 -z-10 bg-ink/80" />
+        <div className="absolute inset-0 -z-10 bg-ink/75" />
         <div className="container-x text-center">
           <h2 className="mx-auto max-w-3xl font-display text-4xl leading-tight font-semibold text-balance sm:text-6xl">
             Koltuğunuz <span className="gold-text italic">hazır.</span>
@@ -216,7 +215,7 @@ export default function HomePage() {
       </section>
 
       {/* ---------- KONUM ---------- */}
-      <section className="py-24 sm:py-32">
+      <section className="border-t border-line bg-coal py-24 sm:py-32">
         <div className="container-x grid gap-12 lg:grid-cols-5">
           <div className="lg:col-span-2">
             <SectionHeading eyebrow="Konum" title="Bizi ziyaret edin" />
@@ -253,7 +252,7 @@ export default function HomePage() {
               src={mapsEmbedUrl(settings.map_query)}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              className="h-full min-h-[380px] w-full grayscale invert-[0.9] hue-rotate-180"
+              className="h-full min-h-[380px] w-full grayscale-[0.4]"
             />
           </div>
         </div>

@@ -24,9 +24,9 @@ export function SectionHeading({
 /** Alt sayfaların üst bandı. */
 export function PageHero({ eyebrow, title, text, image }: { eyebrow: string; title: string; text?: string; image: string }) {
   return (
-    <section className="relative isolate overflow-hidden pt-40 pb-20 sm:pt-48 sm:pb-28">
-      <Image src={image} alt="" fill priority sizes="100vw" className="-z-20 object-cover opacity-35" />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-ink/70 via-ink/60 to-ink" />
+    <section className="theme-dark relative isolate mb-20 overflow-hidden bg-ink pt-40 pb-20 sm:mb-24 sm:pt-48 sm:pb-28">
+      <Image src={image} alt="" fill priority sizes="100vw" className="-z-20 object-cover opacity-40" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-ink/80 via-ink/60 to-ink/90" />
       <div className="container-x animate-fade-up">
         <span className="eyebrow">{eyebrow}</span>
         <h1 className="mt-5 max-w-3xl font-display text-5xl leading-[1.05] font-semibold text-balance sm:text-6xl">

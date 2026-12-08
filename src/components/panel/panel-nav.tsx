@@ -23,12 +23,12 @@ export function PanelNav({ pendingCount }: { pendingCount: number }) {
             key={item.href}
             href={item.href}
             className={`flex shrink-0 items-center justify-between gap-3 rounded-xl px-4 py-2.5 text-sm font-medium transition ${
-              active ? "bg-gold text-ink" : "text-cream/80 hover:bg-graphite"
+              active ? "bg-gold text-white" : "text-cream/80 hover:bg-graphite"
             }`}
           >
             {item.label}
             {item.href === "/panel/randevular" && pendingCount > 0 && (
-              <span className={`rounded-full px-2 text-xs font-bold ${active ? "bg-ink text-gold" : "bg-gold text-ink"}`}>
+              <span className={`rounded-full px-2 text-xs font-bold ${active ? "bg-ink text-gold" : "bg-gold text-white"}`}>
                 {pendingCount}
               </span>
             )}

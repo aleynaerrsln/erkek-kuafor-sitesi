@@ -55,7 +55,7 @@ export function InstagramFeed({ posts, handle, limit }: { posts: InstagramPost[]
             {index % 2 === 0 ? <IconPlay className="size-3.5" /> : <IconInstagram className="size-4" />}
           </span>
           <span className="absolute inset-0 grid place-items-center opacity-0 transition group-hover:opacity-100">
-            <span className="flex items-center gap-2 rounded-full bg-gold px-4 py-2 text-xs font-bold text-ink">
+            <span className="flex items-center gap-2 rounded-full bg-gold px-4 py-2 text-xs font-bold text-white">
               <IconInstagram className="size-4" /> Instagram&apos;da izle
             </span>
           </span>

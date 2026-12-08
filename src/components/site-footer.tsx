@@ -6,7 +6,7 @@ import { IconInstagram, IconPhone, IconPin, IconScissors, IconWhatsApp } from ".
 export function SiteFooter({ settings }: { settings: Settings }) {
   const year = new Date().getFullYear();
   return (
-    <footer className="mt-auto border-t border-line bg-coal">
+    <footer className="theme-dark pattern-dark mt-auto">
       <div className="container-x grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-4">
         <div className="lg:col-span-1">
           <Link href="/" className="flex items-center gap-3">

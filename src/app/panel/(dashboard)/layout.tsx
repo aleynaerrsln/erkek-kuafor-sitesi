@@ -16,7 +16,7 @@ export default async function PanelLayout({ children }: { children: React.ReactN
   const pending = countAppointments("pending", shopNow().date);
 
   return (
-    <div className="min-h-svh lg:grid lg:grid-cols-[260px_1fr]">
+    <div className="theme-dark min-h-svh bg-ink lg:grid lg:grid-cols-[260px_1fr]">
       <aside className="border-b border-line bg-coal p-4 lg:sticky lg:top-0 lg:h-svh lg:border-r lg:border-b-0 lg:p-6">
         <div className="flex items-center justify-between lg:block">
           <Link href="/panel" className="flex items-center gap-3">

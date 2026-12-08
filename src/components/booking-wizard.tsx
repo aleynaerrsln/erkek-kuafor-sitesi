@@ -191,7 +191,7 @@ export function BookingWizard(props: Props) {
                             >
                               <span
                                 className={`grid size-6 shrink-0 place-items-center rounded-md border transition ${
-                                  on ? "border-gold bg-gold text-ink" : "border-line"
+                                  on ? "border-gold bg-gold text-white" : "border-line"
                                 }`}
                               >
                                 {on && <IconCheck className="size-4" />}
@@ -298,7 +298,7 @@ export function BookingWizard(props: Props) {
                       disabled={!open}
                       onClick={() => chooseDate(d)}
                       className={`flex w-[68px] shrink-0 snap-start flex-col items-center rounded-xl border py-3 transition disabled:cursor-not-allowed disabled:opacity-30 ${
-                        active ? "border-gold bg-gold text-ink" : "border-line bg-graphite hover:border-cream/30"
+                        active ? "border-gold bg-gold text-white" : "border-line bg-graphite hover:border-cream/30"
                       }`}
                     >
                       <span className={`text-[0.65rem] font-semibold uppercase ${active ? "" : "text-muted"}`}>
@@ -343,7 +343,7 @@ export function BookingWizard(props: Props) {
                           onClick={() => setSlot(s)}
                           aria-pressed={slot === s}
                           className={`h-12 rounded-xl border text-sm font-semibold tabular-nums transition ${
-                            slot === s ? "border-gold bg-gold text-ink" : "border-line bg-graphite hover:border-gold"
+                            slot === s ? "border-gold bg-gold text-white" : "border-line bg-graphite hover:border-gold"
                           }`}
                         >
                           {minutesToTime(s)}
@@ -416,7 +416,7 @@ export function BookingWizard(props: Props) {
               </label>
 
               {state.error && (
-                <p role="alert" className="mt-6 rounded-xl border border-red-500/40 bg-red-500/10 px-4 py-3 text-sm text-red-200">
+                <p role="alert" className="mt-6 rounded-xl border border-red-500/40 bg-red-500/10 px-4 py-3 text-sm text-red-700">
                   {state.error}
                 </p>
               )}

@@ -9,7 +9,7 @@ export function TeamGrid({ barbers }: { barbers: Barber[] }) {
     <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
       {barbers.map((barber) => (
         <article key={barber.id} className="group">
-          <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-line bg-graphite">
+          <div className="theme-dark relative aspect-[4/5] overflow-hidden rounded-2xl bg-graphite shadow-md">
             {barber.photo_url ? (
               <Image
                 src={barber.photo_url}

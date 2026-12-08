@@ -32,13 +32,13 @@ export function SiteHeader({ name, tagline }: { name: string; tagline: string })
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        transparent ? "bg-transparent py-6" : "border-b border-line/70 bg-ink/90 py-3 backdrop-blur-md"
+      className={`theme-dark fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
+        transparent ? "bg-transparent py-6" : "border-b border-line/70 bg-ink/95 py-3 shadow-lg shadow-black/10 backdrop-blur-md"
       }`}
     >
       <div className="container-x flex items-center justify-between gap-6">
         <Link href="/" className="group flex items-center gap-3" onClick={() => setOpen(false)}>
-          <span className="grid size-10 place-items-center rounded-full border border-gold/60 text-gold transition group-hover:bg-gold group-hover:text-ink">
+          <span className="grid size-10 place-items-center rounded-full border border-gold/60 text-gold transition group-hover:bg-gold group-hover:text-white">
             <IconScissors className="size-5" />
           </span>
           <span className="leading-none">

@@ -21,7 +21,7 @@ export function CancelForm() {
         <input id="phone" name="phone" type="tel" required className="input" placeholder="05xx xxx xx xx" />
       </div>
       {state.error && (
-        <p role="alert" className="rounded-xl border border-red-500/40 bg-red-500/10 px-4 py-3 text-sm text-red-200">
+        <p role="alert" className="rounded-xl border border-red-500/40 bg-red-500/10 px-4 py-3 text-sm text-red-700">
           {state.error}
         </p>
       )}

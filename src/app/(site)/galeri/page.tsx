@@ -34,7 +34,7 @@ export default function GalleryPage() {
                 sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                 className="h-auto w-full object-cover transition duration-700 group-hover:scale-105"
               />
-              <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/90 to-transparent p-5 text-sm opacity-0 transition group-hover:opacity-100">
+              <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent p-5 text-sm text-white opacity-0 transition group-hover:opacity-100">
                 {photo.alt}
               </figcaption>
             </figure>
@@ -43,7 +43,7 @@ export default function GalleryPage() {
       </section>
 
       {posts.length > 0 && (
-        <section className="border-t border-line bg-coal py-24">
+        <section className="theme-dark pattern-dark py-24">
           <div className="container-x">
             <SectionHeading eyebrow="Instagram" title="Videolarımız" />
             <div className="mt-12">

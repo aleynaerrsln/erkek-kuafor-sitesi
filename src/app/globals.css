@@ -1,15 +1,21 @@
 @import "tailwindcss";
 
+/*
+ * Renk sistemi: varsayılan tema AÇIK (krem/beyaz zemin, koyu gri yazı).
+ * Bir bölüme "theme-dark" sınıfı verilince aynı renk adları antrasit tonlarına döner.
+ * ink = bölüm zemini, coal = kart/alternatif zemin, graphite = giriş alanı/hover,
+ * line = çizgi, cream = ana yazı, muted = ikincil yazı, gold = bronz vurgu.
+ */
 @theme {
-  --color-ink: #0a0a0b;
-  --color-coal: #111113;
-  --color-graphite: #18181b;
-  --color-line: #2a2a2f;
-  --color-gold: #c9a35b;
-  --color-gold-soft: #e4c98f;
-  --color-gold-deep: #9c7a3c;
-  --color-cream: #f1ebe1;
-  --color-muted: #a19b90;
+  --color-ink: #f6f2ed;
+  --color-coal: #ffffff;
+  --color-graphite: #efe9e2;
+  --color-line: #e3dbd1;
+  --color-gold: #ad8858;
+  --color-gold-soft: #c3a077;
+  --color-gold-deep: #8a6a40;
+  --color-cream: #2b2926;
+  --color-muted: #6f6962;
 
   --font-display: var(--font-playfair), "Times New Roman", serif;
   --font-sans: var(--font-manrope), system-ui, sans-serif;
@@ -26,6 +32,27 @@ html {
   background: var(--color-ink);
 }
 
+/* Koyu bölümler: siyah yerine antrasit gri */
+.theme-dark {
+  --color-ink: #232323;
+  --color-coal: #2a2a2a;
+  --color-graphite: #333333;
+  --color-line: #3e3e3e;
+  --color-cream: #f4efe8;
+  --color-muted: #b4aea6;
+  --color-gold: #c09a68;
+  --color-gold-soft: #d6b88f;
+  color: var(--color-cream);
+}
+
+/* Koyu bölümlerde Barberstown tarzı çok hafif doku */
+.pattern-dark {
+  background-color: var(--color-ink);
+  background-image:
+    radial-gradient(circle at 1px 1px, rgb(255 255 255 / 0.035) 1px, transparent 0);
+  background-size: 18px 18px;
+}
+
 body {
   background: var(--color-ink);
   color: var(--color-cream);
@@ -34,7 +61,7 @@ body {
 
 ::selection {
   background: var(--color-gold);
-  color: var(--color-ink);
+  color: #fff;
 }
 
 @layer components {
@@ -51,14 +78,14 @@ body {
   }
 
   .btn-gold {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold px-7 py-3.5 text-sm font-bold tracking-wide text-ink transition hover:bg-gold-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold disabled:cursor-not-allowed disabled:opacity-50;
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold px-7 py-3.5 text-sm font-bold tracking-wide text-white shadow-sm shadow-gold/30 transition hover:bg-gold-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold disabled:cursor-not-allowed disabled:opacity-50;
   }
   .btn-outline {
     @apply inline-flex items-center justify-center gap-2 rounded-full border border-cream/30 px-7 py-3.5 text-sm font-semibold tracking-wide text-cream transition hover:border-gold hover:text-gold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold;
   }
 
   .card {
-    @apply rounded-2xl border border-line bg-coal;
+    @apply rounded-2xl border border-line bg-coal shadow-[0_1px_3px_rgb(0_0_0/0.04)];
   }
 
   .input {

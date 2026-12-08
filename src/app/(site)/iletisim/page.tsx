@@ -58,7 +58,7 @@ export default function ContactPage() {
                 src={mapsEmbedUrl(s.map_query)}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                className="h-full min-h-[360px] w-full grayscale invert-[0.9] hue-rotate-180"
+                className="h-full min-h-[360px] w-full grayscale-[0.4]"
               />
             </div>
           </div>

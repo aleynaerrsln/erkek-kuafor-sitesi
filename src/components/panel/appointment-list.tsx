@@ -77,7 +77,7 @@ export function AppointmentList({ items, showDate = true }: { items: Appointment
                 <input type="hidden" name="status" value={next.status} />
                 <button
                   className={`rounded-full px-4 py-1.5 text-xs font-bold transition ${
-                    next.primary ? "bg-gold text-ink hover:bg-gold-soft" : "border border-line text-cream/80 hover:border-cream/40"
+                    next.primary ? "bg-gold text-white hover:bg-gold-soft" : "border border-line text-cream/80 hover:border-cream/40"
                   }`}
                 >
                   {next.label}

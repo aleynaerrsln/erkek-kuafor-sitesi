@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: "Panel Girişi", robots: { index: fal
 export default async function LoginPage() {
   if (await isAuthenticated()) redirect("/panel");
   return (
-    <div className="grid min-h-svh place-items-center px-5">
+    <div className="theme-dark grid min-h-svh place-items-center bg-ink px-5">
       <div className="w-full max-w-sm">
         <div className="text-center">
           <span className="mx-auto grid size-14 place-items-center rounded-full border border-gold/60 text-gold">

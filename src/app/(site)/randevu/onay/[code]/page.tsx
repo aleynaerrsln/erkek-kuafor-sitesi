@@ -29,7 +29,7 @@ export default async function ConfirmationPage({ params }: PageProps<"/randevu/o
       <div className="container-x max-w-2xl">
         <div className="card overflow-hidden">
           <div className="border-b border-line bg-gradient-to-b from-gold/15 to-transparent px-8 pt-12 pb-10 text-center">
-            <span className="mx-auto grid size-16 place-items-center rounded-full bg-gold text-ink">
+            <span className="mx-auto grid size-16 place-items-center rounded-full bg-gold text-white">
               <IconCheck className="size-8" />
             </span>
             <h1 className="mt-6 font-display text-4xl font-semibold">
